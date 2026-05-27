@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <title>Contacto</title>
+    <link rel="stylesheet" href="../../styles/styles.css" />
+</head>
+
+<body>
+    <div class="container">
+        <h1>Contacto</h1>
+
+        <div class="card">
+            <h2>Formulario de contacto</h2>
+            <form>
+                <div class="form-field">
+                    <label for="name">Nombre</label>
+                    <input id="name" name="name" placeholder="Ej. Agente Holden" required />
+                </div>
+                <div class="form-field">
+                    <label for="email">Correo electrónico</label>
+                    <input id="email" name="email" type="email" placeholder="nombre@archivo.com" required />
+                </div>
+                <div class="form-field">
+                    <label for="subject">Asunto</label>
+                    <select id="subject" name="subject" required>
+                        <option value="">-- Seleccione --</option>
+                        <option>Reporte de error</option>
+                        <option>Consulta de contenido</option>
+                        <option>Otros</option>
+                    </select>
+                </div>
+                <div class="form-field">
+                    <label for="message">Mensaje</label>
+                    <textarea id="message" name="message" rows="5" placeholder="Escribe aquí..." required></textarea>
+                </div>
+                <button class="btn">Enviar mensaje</button>
+            </form>
+        </div>
+
+        <div class="card">
+            <h2>Formulario de investigador</h2>
+            <form>
+                <div class="form-field">
+                    <label for="agent">Nombre del investigador</label>
+                    <input id="agent" name="agent" placeholder="Ej. Agente Mason" required />
+                </div>
+                <div class="form-field">
+                    <label for="case">Caso relacionado</label>
+                    <input id="case" name="case" placeholder="Ej. Caso Zodiac" required />
+                </div>
+                <div class="form-field">
+                    <label for="note">Observaciones</label>
+                    <textarea id="note" name="note" rows="5" placeholder="Describe lo encontrado..." required></textarea>
+                </div>
+                <button class="btn">Enviar reporte</button>
+            </form>
+        </div>
+
+        <h2>Instrucciones</h2>
+        <ul class="trait-list">
+            <li><strong>Contacto:</strong> Completa el formulario 1 para comunicaciones.</li>
+            <li><strong>Reportes:</strong> Utiliza el formulario 2 para ingresar datos de investigación.</li>
+            <li><strong>Validación:</strong> El sistema opera solo con validación HTML estándar.</li>
+        </ul>
+
+        <h2>Puntos claves</h2>
+        <ul class="trait-list">
+            <li><strong>Arquitectura:</strong> HTML puro.</li>
+            <li><strong>Seguridad:</strong> Cero scripts ejecutables.</li>
+            <li><strong>Accesibilidad:</strong> Interfaz optimizada para el modo oscuro.</li>
+        </ul>
+    </div>
+</body>
+
+</html>

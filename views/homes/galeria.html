@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <title>Galería</title>
+    <link rel="stylesheet" href="../../styles/styles.css" />
+</head>
+
+<body>
+    <div class="container">
+        <h1>Galería interactiva</h1>
+<p>Esta galería incluye cuatro mapas de imagen, capas superpuestas con CSS y lienzos canvas decorativos (sin JavaScript).</p>
+
+        <div class="gallery-grid">
+            <figure class="figure-crop">
+                <img class="img-crop-fill" src="../../imagenes/asesinos1.jpeg" usemap="#mapa1" alt="Mapa de evidencias" />
+                <map name="mapa1">
+                    <area shape="rect" coords="10,10,220,130" href="psicopatia.html" alt="Perfiles" />
+                    <area shape="circle" coords="320,90,60" href="asesinosorganizados.html" alt="Escena" />
+                </map>
+                <figcaption>Mapa 1: Evidencias y perfiles</figcaption>
+            </figure>
+
+            <figure>
+                <img src="../../imagenes/jeff1.jpeg" usemap="#mapa2" alt="Mapa de casos" />
+                <map name="mapa2">
+                    <area shape="poly" coords="20,20,240,24,260,120,40,130" href="../casosfamosos/jeffrey.html" alt="Cronología" />
+                    <area shape="rect" coords="280,40,500,170" href="../casosfamosos/richard.html" alt="Forense" />
+                </map>
+                <figcaption>Mapa 2: Cronología y evidencia</figcaption>
+            </figure>
+
+            <figure>
+                <img src="../../imagenes/charles.jpeg" usemap="#mapa3" alt="Mapa de sectas" />
+                <map name="mapa3">
+                    <area shape="circle" coords="90,90,70" href="sectas.html" alt="Culto" />
+                    <area shape="rect" coords="240,20,480,140" href="canibales.html" alt="Control" />
+                </map>
+                <figcaption>Mapa 3: Sectas y manipulación</figcaption>
+            </figure>
+
+            <figure>
+                <img src="../../imagenes/psicopatia.jpeg" usemap="#mapa4" alt="Mapa psicológico" />
+                <map name="mapa4">
+                    <area shape="rect" coords="15,15,250,130" href="victimas.html" alt="Rasgos" />
+                    <area shape="circle" coords="340,80,65" href="linea_tiempo.html" alt="Conducta" />
+                </map>
+                <figcaption>Mapa 4: Psicopatía y comportamiento</figcaption>
+            </figure>
+        </div>
+
+        <div class="content-lists">
+            <div class="list-card">
+                <h2>Contenido del Archivo</h2>
+                <ul class="trait-list">
+                    <li><strong>Fichas policiales detalladas:</strong> Perfiles cronológicos, métodos de operación (MO) y marcas distintivas de cada criminal.</li>
+                    <li><strong>Galería de evidencia fotográfica:</strong> Imágenes de archivo histórico, cartas originales y retratos hablados restaurados.</li>
+                    <li><strong>Análisis del entorno:</strong> Mapas de las zonas de acecho y líneas de tiempo con el despliegue de las investigaciones de la época.</li>
+                </ul>
+            </div>
+            <div class="list-card">
+                <h2>Protocolo de Análisis</h2>
+                <ol>
+                    <li><strong>Selecciona un perfil de la galería:</strong> Explora el índice alfabético o filtra por periodo histórico y firma delictiva.</li>
+                    <li><strong>Examina la evidencia recolectada:</strong> Accede directamente a las transcripciones de interrogatorios y reportes forenses oficiales.</li>
+                    <li><strong>Compara los patrones de conducta:</strong> Contrasta rasgos psicopatológicos entre asesinos organizados y desorganizados del archivo.</li>
+                </ol>
+            </div>
+        </div>
+
+        <canvas class="static-canvas static-canvas--scan" width="480" height="90" title="Escáner de evidencias">
+            Panel de escaneo forense (canvas con animación CSS).
+        </canvas>
+
+        <div class="animation-panel">
+            <h2>Visor de Evidencia Interactiva</h2>
+            <div class="band band-1"></div>
+            <div class="band band-2"></div>
+            <div class="band band-3"></div>
+            <p>Exploración visual avanzada mediante reconstrucción de escenas y superposición de archivos clasificados. Desplaza el cursor sobre los expedientes para revelar las identidades ocultas, las firmas de los depredadores y los reportes de balística originales de la época.</p>
+        </div>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="utf-8" />
+    <title>Feedback</title>
+    <link rel="stylesheet" href="../../styles/styles.css" />
+</head>
+
+<body>
+    <div class="container">
+        <h1>Feedback</h1>
+        <div class="card">
+            <form>
+                <div class="form-field">
+                    <label for="topic">Tema</label>
+                    <select id="topic" name="topic" required>
+                        <option value="">--Seleccione--</option>
+                        <option>Errores</option>
+                        <option>Contenido</option>
+                        <option>Otro</option>
+                    </select>
+                </div>
+                <div class="form-field">
+                    <label for="details">Detalles</label>
+                    <textarea id="details" name="details" rows="6" required></textarea>
+                </div>
+                <button class="btn">Enviar feedback</button>
+            </form>
+        </div>
+
+        <h2>Puntos rápidos</h2>
+        <ol>
+            <li>Revisa fuentes</li>
+            <li>Corrige fechas</li>
+            <li>Reporta imágenes rotas</li>
+        </ol>
+    </div>
+</body>
+
+</html>
